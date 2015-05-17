@@ -1,1 +1,1 @@
-Hello, my name is Ekyl. I've noticed you have nothing in this repository. I would like to ask that you delete the OpenWorld organization/user account, because I can put it to use.
+Hello, my name is Nick (username Ekyl). I've noticed you have nothing in this repository. I would like to ask that you delete the OpenWorld organization/user account, because I can put it to use.
